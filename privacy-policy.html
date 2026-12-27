@@ -50,7 +50,7 @@
 
   <h2>Map and routing services</h2>
 
-  <p>The App contacts these services directly over HTTPS. Each one receives your IP address and the request itself. Map-tile requests show roughly which area you are viewing. Routing and Overpass requests contain coordinates for the area or route you are generating. Each provider’s own terms and privacy policy apply.</p>
+  <p>The App contacts these services directly over HTTPS. Each one receives your IP address and the request itself. Map-tile requests show roughly which area you are viewing. Routing and Overpass requests contain coordinates for the area or route you are generating. To make courses appear faster, the App also prepares one around your current position while the setup screen is open, so these requests, including your precise position, can be sent before you press Generate. Each provider’s own terms and privacy policy apply.</p>
 
   <table>
     <tr><th>Service</th><th>Used for</th><th>When</th></tr>
@@ -61,8 +61,8 @@
     <tr><td>MapAnt Finland, Luxembourg and Spain (<code>mapant.fi</code>, <code>mapant.orienteering.lu</code>, <code>mapant.es</code>)</td><td>Orienteering-style maps</td><td>If you select MapAnt in those countries</td></tr>
     <tr><td>swisstopo (<code>wmts.geo.admin.ch</code>)</td><td>Swiss national map</td><td>If you select it</td></tr>
     <tr><td>Kartverket (<code>cache.kartverket.no</code>)</td><td>Norwegian national map</td><td>If you select it</td></tr>
-    <tr><td>OSRM (<code>routing.openstreetmap.de</code>)</td><td>Walking paths between checkpoints</td><td>When routes are generated</td></tr>
-    <tr><td>Overpass API (<code>overpass-api.de</code>, and <code>overpass.osm.ch</code> in Switzerland)</td><td>Nearby map features for placing and naming checkpoints</td><td>When routes are generated</td></tr>
+    <tr><td>OSRM (<code>routing.openstreetmap.de</code>)</td><td>Walking paths between checkpoints</td><td>When a course is generated or prepared in the background, and when you place a start, finish or checkpoint on the map</td></tr>
+    <tr><td>Overpass API (<code>overpass-api.de</code>, and <code>overpass.osm.ch</code> in Switzerland)</td><td>Nearby map features for placing and naming checkpoints</td><td>When a course is generated or prepared in the background</td></tr>
   </table>
 
   <p>Map data © OpenStreetMap contributors and the providers above.</p>
